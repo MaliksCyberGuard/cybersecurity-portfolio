@@ -3,3 +3,8 @@ function scrollToSection(sectionId) {
         behavior: "smooth"
     });
 }
+
+function openGitHub() {
+    window.open("https://github.com/MaliksCyberGuard", "_blank");
+}
+
